@@ -1,0 +1,9 @@
+oracle_hostname: oracle-dev
+oracle_domain: localdomain
+backup_ebs_dev: /dev/xvdc
+backup_ebs_mount: /backup
+data_ebs_dev: /dev/xvdb
+data_ebs_mount: /u01
+scripts_base: /u01/scripts/oracle-provision
+# Path on the Ansible control node. Download LINUX.X64_180000_db_home.zip from Oracle.
+software_location: /scripts/software/LINUX.X64_180000_db_home.zip
