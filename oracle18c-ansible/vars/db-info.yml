@@ -1,5 +1,0 @@
-oracle_sid: devdb
-backup_dir: /backup/fast_recovery_area
-# No passwords are stored in this repository. The playbooks use sudo, so the
-# oracle OS account does not need a password. Database passwords, when added
-# later, belong in an Ansible Vault file (see README).
