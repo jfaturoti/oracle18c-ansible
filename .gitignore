@@ -1,0 +1,5 @@
+inventory.ini
+*.vault_pass
+.vault_pass*
+*.retry
+*.zip
