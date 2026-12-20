@@ -1,0 +1,7 @@
+oracle_base: /u01/app/oracle
+oracle_home: "{{ oracle_base }}/product/18.3.0/dbhome_1"
+classpath: "{{ oracle_home }}/jlib:{{ oracle_home }}/rdbms/jlib"
+ld_library_path: "{{ oracle_home }}/lib:/lib:/usr/lib"
+paths: "{{ oracle_home }}/bin:/usr/sbin:$PATH"
+tmp_dir: /tmp
+tns_admin: "{{ oracle_home }}/network/admin"
